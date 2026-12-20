@@ -1,0 +1,1 @@
+https://github.com/are-carl-edge/brotli/issues/1

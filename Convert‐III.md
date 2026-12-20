@@ -5,8 +5,8 @@ To Jago:
 <!--StartFragment-->
 TASK | NOTES
 -- | --
-Visit VivoSim island | Visit VivoSim Island store once to gain your XP
-Visit Lugo village themed store | Visit the themed store in Lugo village once to gain your XP
+Visit `Sims too` island | Visit [] Island store once to gain your XP
+Visit [] village themed store | Visit the themed store in [] village once to gain your XP
 Use the WC/Potty 5 times | Works with the updated items in Expansion Pack 5 Eco-converting
 Use the WC/Potty 100 times |  
 Make 4 batches of SF Salt on the SF Drying Rack | Works with the updated items in Expansion Pack 4 Crafting

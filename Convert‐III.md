@@ -1,4 +1,4 @@
-To Jago:
+To Jago: https://github.com/are-carl-edge/Quintonia-SatyrFarm/wiki
 ```
 <html>
 <body>

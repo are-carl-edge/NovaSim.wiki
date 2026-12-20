@@ -1,4 +1,6 @@
 Welcome to the NovaSim wiki! 🍯🪢🌕🐟🌊[]III
+<img width="2048" height="1152" alt="image" src="https://github.com/user-attachments/assets/cc55fd10-eb16-4182-a7cb-75bf4ef4cd72" />
+
 ```
 https://github.com/are-carl-edge/Quintonia-SatyrFarm/wiki
 https://github.com/are-carl-edge/NovaSim/wiki/Convert%E2%80%90III

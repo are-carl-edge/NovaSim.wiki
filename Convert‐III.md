@@ -25,3 +25,9 @@ Send 1000 units of tesla energy to the grid |  
 </body>
 </html>
 ```
+Example `vi` for [][]
+Considering `L` and a `i` or a `u`
+Doing this repo: `No` for TerraNova DinoTOPia
+From: [][]vosim.[]/worlds/tasks
+[] III
+mono or net
